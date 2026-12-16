@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://johnrish.site"),
   title: {
     default: "Dev. John — Independent Developer & Digital Problem Solver",
     template: "%s — Dev. John"
