@@ -110,7 +110,7 @@ export default function Experience() {
           x: 0.45,
           ease: "none",
           scrollTrigger: {
-            trigger: ".hero",
+            trigger: host.closest(".hero") || host,
             start: "top top",
             end: "bottom top",
             scrub: 1.5
