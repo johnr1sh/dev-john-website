@@ -162,7 +162,7 @@ export default function Home() {
           <h2>Let’s make<br /><em>it happen.</em></h2>
           <div className="contact-aside">
             <p>Tell me what you’re working on. A clear brief is helpful, but a rough idea is a good place to start.</p>
-            <a className="contact-email" href="mailto:hugesmile3@gmail.com">hugesmile3@gmail.com <span>↗</span></a>
+            <a className="contact-email" href="mailto:hugesmil3@gmail.com">hugesmil3@gmail.com <span>↗</span></a>
             <a className="contact-cta" href="https://johnrish.site/book" target="_blank" rel="noreferrer">Book a conversation <span>↗</span></a>
             <p className="contact-location">SOUTHERN LEYTE, PHILIPPINES<br />WORKING REMOTELY · EN / AR</p>
           </div>
